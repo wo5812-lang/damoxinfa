@@ -1,0 +1,9 @@
+_private/
+*.mp4
+*.mov
+*.srt
+*.vtt
+*.wav
+*.m4a
+.DS_Store
+__pycache__/
