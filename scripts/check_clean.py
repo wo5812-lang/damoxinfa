@@ -13,9 +13,9 @@ import argparse, re, sys
 from pathlib import Path
 
 MEDIA = {".mp4", ".mov", ".webm", ".mkv", ".mp3", ".wav", ".m4a", ".aac", ".flac",
-         ".jpg", ".jpeg", ".png", ".webp", ".gif", ".heic", ".srt", ".vtt", ".ass", ".lrc", ".opml"}
-TEXT = {".md", ".txt", ".csv", ".json", ".py", ".sh", ".tpl", ".yaml", ".yml", ".html"}
-ALLOW_URL = ("creativecommons.org", "opensource.org", "spdx.org")
+         ".jpg", ".jpeg", ".png", ".webp", ".gif", ".heic", ".srt", ".vtt", ".ass", ".lrc"}
+TEXT = {".md", ".txt", ".csv", ".json", ".py", ".sh", ".tpl", ".yaml", ".yml", ".html", ".opml"}
+ALLOW_URL = ("creativecommons.org", "opensource.org", "spdx.org", "127.0.0.1", "localhost")
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("root"); ap.add_argument("--max-quote", type=int, default=20)
 a = ap.parse_args()
